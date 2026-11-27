@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-11T06:47:23.741Z",
+  "generatedAt": "2026-11-27T07:47:26.768Z",
   "navigationConfig": {
     "brandFirst": "AMEDINA",
     "brandLast": ".DEV",
@@ -412,7 +412,7 @@
       "iconScale": 1.3,
       "order": 2,
       "enabled": "TRUE",
-      "documentationLink": null
+      "documentationLink": ""
     },
     {
       "id": 2,
@@ -445,7 +445,7 @@
       "iconScale": 1.25,
       "order": 4,
       "enabled": "TRUE",
-      "documentationLink": null
+      "documentationLink": ""
     },
     {
       "id": 3,
@@ -478,7 +478,7 @@
       "iconScale": "",
       "order": 3,
       "enabled": "TRUE",
-      "documentationLink": null
+      "documentationLink": ""
     },
     {
       "id": 4,
@@ -511,7 +511,7 @@
       "iconScale": 1.3,
       "order": 5,
       "enabled": "TRUE",
-      "documentationLink": null
+      "documentationLink": ""
     },
     {
       "id": 5,
@@ -523,7 +523,7 @@
       "itchLink": "",
       "assetStoreLink": "",
       "assetStoreComingSoon": "FALSE",
-      "gallerySize": "half",
+      "gallerySize": "",
       "cardLabel": "",
       "galleryAssetIds": "",
       "demoEmbedUrl": "",
@@ -544,7 +544,7 @@
       "iconScale": "",
       "order": 6,
       "enabled": "TRUE",
-      "documentationLink": null
+      "documentationLink": ""
     },
     {
       "id": 6,
@@ -556,7 +556,7 @@
       "itchLink": "",
       "assetStoreLink": "",
       "assetStoreComingSoon": "FALSE",
-      "gallerySize": "half",
+      "gallerySize": "",
       "cardLabel": "",
       "galleryAssetIds": "",
       "demoEmbedUrl": "",
@@ -577,7 +577,7 @@
       "iconScale": 1,
       "order": 7,
       "enabled": "TRUE",
-      "documentationLink": null
+      "documentationLink": ""
     },
     {
       "id": 7,
@@ -611,6 +611,39 @@
       "order": 1,
       "enabled": "TRUE",
       "documentationLink": "https://github.com/Albjav12345/datacraft-updates/blob/main/docs/guides/index.md"
+    },
+    {
+      "id": 8,
+      "title": "HomeHub",
+      "subtitle": "Home Network & Lighting Control",
+      "problem": "Managing a home network or server often means switching between separate tools to check devices, diagnose connectivity, and control the lights.",
+      "solution": "HomeHub is a home control hub with a native Android app and a web dashboard. It brings together network status, connected devices, and lighting controls, with scenes and schedules for everyday routines. The interactive network map distinguishes confirmed, estimated, and unknown connections. Scheduled lighting requires a configured HomeHub Core and WLED.",
+      "githubLink": "",
+      "itchLink": "",
+      "assetStoreLink": "",
+      "assetStoreComingSoon": "",
+      "gallerySize": "",
+      "cardLabel": "",
+      "galleryAssetIds": "",
+      "demoEmbedUrl": "",
+      "demoType": "video",
+      "videoAssetId": {
+        "text": "project-8-video",
+        "hyperlink": "#'ASSETS'!A59"
+      },
+      "thumbnailAssetId": {
+        "text": "project-8-thumbnail",
+        "hyperlink": "#'ASSETS'!A60"
+      },
+      "iconAssetId": {
+        "text": "project-8-icon",
+        "hyperlink": "#'ASSETS'!A61"
+      },
+      "iconFit": "",
+      "iconScale": "",
+      "order": 8,
+      "enabled": "TRUE",
+      "documentationLink": ""
     }
   ],
   "projectStackEntries": [
@@ -853,6 +886,102 @@
       },
       "label": "UPM",
       "order": 6
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Kotlin",
+      "order": 1
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Jetpack Compose",
+      "order": 2
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "FastAPI",
+      "order": 3
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Material 3",
+      "order": 4
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "React",
+      "order": 5
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "TypeScript",
+      "order": 6
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Vite",
+      "order": 7
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Python",
+      "order": 8
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "SQLite",
+      "order": 9
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "MitraStar",
+      "order": 10
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "ESP32",
+      "order": 11
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "WLED",
+      "order": 12
     }
   ],
   "projectArchEntries": [
@@ -1188,6 +1317,69 @@
       "label": "Load saved state",
       "workflow": "Local saves",
       "order": 24
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Android app / web dashboard",
+      "workflow": "Network overview",
+      "order": 1
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "HomeHub Core",
+      "workflow": "Network overview",
+      "order": 2
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "MitraStar and device status",
+      "workflow": "Network overview",
+      "order": 3
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Interactive map",
+      "workflow": "Network overview",
+      "order": 4
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "Scene or schedule",
+      "workflow": "Lighting routines",
+      "order": 5
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "HomeHub Core + SQLite",
+      "workflow": "Lighting routines",
+      "order": 6
+    },
+    {
+      "project_id": {
+        "text": "8",
+        "hyperlink": "#'PROJECTS'!A16"
+      },
+      "label": "ESP32 with WLED",
+      "workflow": "Lighting routines",
+      "order": 7
     }
   ],
   "testimonialSourceEntries": [
@@ -2229,6 +2421,39 @@
       "notes": "Silent gameplay clip from Datacraft Video V2 (zdBUlh_PtRc). The full demo plays on YouTube.",
       "enabled": true,
       "status": "READY -> /assets/projects/datacraft-demo-v2.mp4"
+    },
+    {
+      "assetId": "project-8-video",
+      "kind": "video",
+      "mode": "existing_public",
+      "sourceValue": "/assets/projects/refined/homehub-studio-v1.mp4",
+      "targetPublicPath": "/assets/projects/refined/homehub-studio-v1.mp4",
+      "alt": "HomeHub Android demonstration",
+      "notes": "Reviewed Android recording with anonymized device details",
+      "enabled": true,
+      "status": "READY -> /assets/projects/refined/homehub-studio-v1.mp4"
+    },
+    {
+      "assetId": "project-8-thumbnail",
+      "kind": "image",
+      "mode": "existing_public",
+      "sourceValue": "/assets/projects/refined/homehub-studio-v1.webp",
+      "targetPublicPath": "/assets/projects/refined/homehub-studio-v1.webp",
+      "alt": "HomeHub’s Mi casa dashboard in demo mode",
+      "notes": "Android demo capture on a warm living-room background",
+      "enabled": true,
+      "status": "READY -> /assets/projects/refined/homehub-studio-v1.webp"
+    },
+    {
+      "assetId": "project-8-icon",
+      "kind": "icon",
+      "mode": "existing_public",
+      "sourceValue": "/assets/projects/homehub-icon.png",
+      "targetPublicPath": "/assets/projects/homehub-icon.png",
+      "alt": "HomeHub icon",
+      "notes": "Original HomeHub app icon",
+      "enabled": true,
+      "status": "READY -> /assets/projects/homehub-icon.png"
     }
   ],
   "runtime": {
@@ -2975,7 +3200,7 @@
         "assetStoreLink": "",
         "documentationLink": "",
         "assetStoreComingSoon": false,
-        "gallerySize": "half",
+        "gallerySize": "",
         "cardLabel": "",
         "gallery": [],
         "demoEmbedUrl": "",
@@ -3010,7 +3235,7 @@
         "assetStoreLink": "",
         "documentationLink": "",
         "assetStoreComingSoon": false,
-        "gallerySize": "half",
+        "gallerySize": "",
         "cardLabel": "",
         "gallery": [],
         "demoEmbedUrl": "",
@@ -3020,6 +3245,67 @@
         "icon": "/assets/projects/remote-pc-bridge-icon.png",
         "iconFit": "auto",
         "iconScale": 1
+      },
+      {
+        "id": 8,
+        "title": "HomeHub",
+        "subtitle": "Home Network & Lighting Control",
+        "problem": "Managing a home network or server often means switching between separate tools to check devices, diagnose connectivity, and control the lights.",
+        "solution": "HomeHub is a home control hub with a native Android app and a web dashboard. It brings together network status, connected devices, and lighting controls, with scenes and schedules for everyday routines. The interactive network map distinguishes confirmed, estimated, and unknown connections. Scheduled lighting requires a configured HomeHub Core and WLED.",
+        "stack": [
+          "Kotlin",
+          "Jetpack Compose",
+          "FastAPI",
+          "Material 3",
+          "React",
+          "TypeScript",
+          "Vite",
+          "Python",
+          "SQLite",
+          "MitraStar",
+          "ESP32",
+          "WLED"
+        ],
+        "arch": [
+          "Android app / web dashboard",
+          "HomeHub Core",
+          "MitraStar and device status",
+          "Interactive map"
+        ],
+        "workflows": [
+          {
+            "title": "Network overview",
+            "steps": [
+              "Android app / web dashboard",
+              "HomeHub Core",
+              "MitraStar and device status",
+              "Interactive map"
+            ]
+          },
+          {
+            "title": "Lighting routines",
+            "steps": [
+              "Scene or schedule",
+              "HomeHub Core + SQLite",
+              "ESP32 with WLED"
+            ]
+          }
+        ],
+        "githubLink": "",
+        "itchLink": "",
+        "assetStoreLink": "",
+        "documentationLink": "",
+        "assetStoreComingSoon": false,
+        "gallerySize": "",
+        "cardLabel": "",
+        "gallery": [],
+        "demoEmbedUrl": "",
+        "demoType": "video",
+        "videoSource": "/assets/projects/refined/homehub-studio-v1.mp4",
+        "thumbnail": "/assets/projects/refined/homehub-studio-v1.webp",
+        "icon": "/assets/projects/homehub-icon.png",
+        "iconFit": null,
+        "iconScale": null
       }
     ],
     "testimonialsSection": {
@@ -4465,6 +4751,42 @@
         "enabled": true,
         "resolvedUrl": "/assets/projects/datacraft-demo-v2.mp4",
         "status": "READY -> /assets/projects/datacraft-demo-v2.mp4"
+      },
+      {
+        "assetId": "project-8-video",
+        "kind": "video",
+        "mode": "existing_public",
+        "sourceValue": "/assets/projects/refined/homehub-studio-v1.mp4",
+        "targetPublicPath": "/assets/projects/refined/homehub-studio-v1.mp4",
+        "alt": "HomeHub Android demonstration",
+        "notes": "Reviewed Android recording with anonymized device details",
+        "enabled": true,
+        "resolvedUrl": "/assets/projects/refined/homehub-studio-v1.mp4",
+        "status": "READY -> /assets/projects/refined/homehub-studio-v1.mp4"
+      },
+      {
+        "assetId": "project-8-thumbnail",
+        "kind": "image",
+        "mode": "existing_public",
+        "sourceValue": "/assets/projects/refined/homehub-studio-v1.webp",
+        "targetPublicPath": "/assets/projects/refined/homehub-studio-v1.webp",
+        "alt": "HomeHub’s Mi casa dashboard in demo mode",
+        "notes": "Android demo capture on a warm living-room background",
+        "enabled": true,
+        "resolvedUrl": "/assets/projects/refined/homehub-studio-v1.webp",
+        "status": "READY -> /assets/projects/refined/homehub-studio-v1.webp"
+      },
+      {
+        "assetId": "project-8-icon",
+        "kind": "icon",
+        "mode": "existing_public",
+        "sourceValue": "/assets/projects/homehub-icon.png",
+        "targetPublicPath": "/assets/projects/homehub-icon.png",
+        "alt": "HomeHub icon",
+        "notes": "Original HomeHub app icon",
+        "enabled": true,
+        "resolvedUrl": "/assets/projects/homehub-icon.png",
+        "status": "READY -> /assets/projects/homehub-icon.png"
       }
     ]
   }

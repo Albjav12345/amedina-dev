@@ -16,6 +16,13 @@ const editedFilms = new Map([
   },
 ]));
 
+// HomeHub's workbook entry already points to its reviewed presentation master.
+editedFilms.set('/assets/projects/refined/homehub-studio-v1.mp4', {
+  previewStart: 0.35,
+  editedPresentation: true,
+  portraitDemo: true,
+});
+
 export function withProjectFilmEdit(project) {
   const edit = editedFilms.get(project.videoSource);
   return edit ? { ...project, ...edit } : project;

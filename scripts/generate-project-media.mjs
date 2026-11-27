@@ -365,6 +365,7 @@ export async function generateProjectMedia() {
       modalVideo: modalPublicPath,
       ...(demoPoster ? { demoPoster } : {}),
       ...(project.editedPresentation ? { presentation: 'studio' } : {}),
+      ...(project.portraitDemo ? { portraitDemo: true } : {}),
     };
 
     activeOutputs.add(previewPath);

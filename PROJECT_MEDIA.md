@@ -62,3 +62,17 @@ Edited gallery media fills the card with `object-fit: cover` and aligns to the
 top. There are no backdrop extensions or colour-filled side bands. The detail
 player also fills its frame and aligns to the top. The internal window shells
 are inset within the footage. Original projects keep their existing gallery treatment.
+
+## HomeHub
+
+The workbook points directly to the reviewed Android presentation master
+(`homehub-studio-v1.mp4`). The gallery cover uses the Android demo dashboard,
+with its demo notice intact. The player poster is the first frame of the
+reviewed film. The original recording and its audio are kept out of the site.
+Device labels are anonymized, and IP and MAC values are covered before encoding.
+
+The warm room backdrop was made with built-in ImageGen and the instrumental
+track was composed for this edit. The backdrop prompt specified a realistic
+16:9 room at dusk with ivory plaster, pale oak, a warm opal lamp, muted sage
+accents and space for the centred phone. The detail player crops the sides of
+the composition to make the phone easier to read, with a taller crop on mobile.

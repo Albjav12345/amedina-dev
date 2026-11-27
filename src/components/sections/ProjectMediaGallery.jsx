@@ -13,6 +13,7 @@ export default function ProjectMediaGallery({ project }) {
     const active = items[selected];
     const isDemo = active?.type === 'demo';
     const isYoutubeDemo = isDemo && project.demoType === 'youtube';
+    const isPortraitDemo = isDemo && project.media.portraitDemo;
     const image = active?.type === 'image' ? active : { src: project.media.poster || project.thumbnail, alt: `${project.title} preview` };
 
     return (
@@ -21,7 +22,7 @@ export default function ProjectMediaGallery({ project }) {
                 <span className="inline-flex items-center gap-2">{isDemo ? <Play className="h-3 w-3" /> : <Images className="h-3 w-3" />}{isDemo ? 'Project demo' : 'Product gallery'}</span>
                 {items.length > 1 && <span>{String(selected + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}</span>}
             </div>
-            <div className="relative aspect-video overflow-hidden rounded-xl border border-white/10 bg-black shadow-2xl">
+            <div className={`relative overflow-hidden rounded-xl border border-white/10 bg-black shadow-2xl ${isPortraitDemo ? 'aspect-[4/5] md:aspect-[4/3]' : 'aspect-video'}`}>
                 {isYoutubeDemo && active.src && !youtubePlaybackUrl ? (
                     <button
                         type="button"
@@ -51,7 +52,7 @@ export default function ProjectMediaGallery({ project }) {
                         allowFullScreen
                     />
                 ) : isDemo ? (
-                    <video src={project.media.modalVideo} poster={project.media.demoPoster} controls preload="metadata" playsInline className="h-full w-full object-cover object-top" />
+                    <video src={project.media.modalVideo} poster={project.media.demoPoster} controls preload="metadata" playsInline className={`h-full w-full object-cover ${isPortraitDemo ? 'object-center' : 'object-top'}`} />
                 ) : (
                     <a href={image.src} target="_blank" rel="noopener noreferrer" className="group/media block h-full w-full" aria-label={`Open full-size image: ${image.alt}`}>
                         <img src={image.src} alt={image.alt} className="block h-full w-full object-cover object-top" />

@@ -22,6 +22,7 @@ function getRuntimeMedia(project) {
         modalVideo: project.demoType === 'youtube' ? null : derived.modalVideo || fallbackVideo,
         masterVideo: fallbackVideo,
         presentation: derived.presentation,
+        portraitDemo: derived.portraitDemo,
     };
 }
 
