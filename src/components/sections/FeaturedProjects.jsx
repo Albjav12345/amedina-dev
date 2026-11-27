@@ -154,8 +154,10 @@ const FeaturedProjects = ({ onModalActivityChange }) => {
         && (quality.useCompactProjectModal || quality.useVerticalSheetLayout);
     const useMobileProjectSheet = !hasTabletModalSpace && quality.useVerticalSheetLayout;
     const useWideProjectLayout = hasTwoColumnModalSpace;
+    const useNarrowHomeHubLayout = useWideProjectLayout && activeProject?.id === 8;
     const useConstrainedWideProjectLayout = useWideProjectLayout && !quality.useWideProjectModalLayout;
-    const widePanelPadding = useConstrainedWideProjectLayout ? 'md:p-8 xl:p-12' : 'md:p-12';
+    const widePanelPadding = useNarrowHomeHubLayout ? 'md:p-8' : useConstrainedWideProjectLayout ? 'md:p-8 xl:p-12' : 'md:p-12';
+    const wideModalWidth = useNarrowHomeHubLayout ? 'max-w-[1000px]' : 'max-w-6xl';
     const shouldUseDesktopProjectTransition = !useMobileProjectSheet && !useCompactProjectModal;
 
     const cardRefs = useRef({});
@@ -405,7 +407,7 @@ const FeaturedProjects = ({ onModalActivityChange }) => {
         : 'fixed md:absolute top-6 right-6 p-3 rounded-full bg-black/50 backdrop-blur-md border border-white/10 text-white hover:bg-electric-green hover:text-dark-void z-[110] transition-all cursor-pointer';
     const modalShellClass = useCompactProjectModal
         ? `relative w-full max-w-[860px] mx-auto border border-white/10 rounded-2xl overflow-hidden flex flex-col h-auto min-h-[50vh] gpu-accelerated ${quality.allowBlur ? 'shadow-2xl' : 'shadow-[0_12px_40px_rgba(0,0,0,0.45)]'} ${quality.glassClass}`
-        : `project-dialog-shared relative w-full ${useWideProjectLayout ? 'max-w-6xl' : 'max-w-[860px]'} mx-auto border border-white/10 md:rounded-2xl overflow-hidden flex flex-col ${useWideProjectLayout ? 'lg:grid lg:grid-cols-2' : ''} ${useConstrainedWideProjectLayout ? 'max-h-[calc(100dvh-4rem)] lg:grid-rows-[auto_minmax(0,1fr)]' : ''} h-auto min-h-[50vh] gpu-accelerated layout-projection-surface my-8 ${useWideProjectLayout ? 'md:my-0' : 'md:my-auto'} ${quality.allowBlur ? 'shadow-2xl' : 'shadow-[0_12px_40px_rgba(0,0,0,0.45)]'} ${quality.glassClass}`;
+        : `project-dialog-shared relative w-full ${useWideProjectLayout ? wideModalWidth : 'max-w-[860px]'} mx-auto border border-white/10 md:rounded-2xl overflow-hidden flex flex-col ${useWideProjectLayout ? 'lg:grid lg:grid-cols-2' : ''} ${useConstrainedWideProjectLayout ? 'max-h-[calc(100dvh-4rem)] lg:grid-rows-[auto_minmax(0,1fr)]' : ''} h-auto min-h-[50vh] gpu-accelerated layout-projection-surface my-8 ${useWideProjectLayout ? 'md:my-0' : 'md:my-auto'} ${quality.allowBlur ? 'shadow-2xl' : 'shadow-[0_12px_40px_rgba(0,0,0,0.45)]'} ${quality.glassClass}`;
     const projectInfoPanelClass = useCompactProjectModal
         ? 'w-full p-6 flex flex-col order-2 border-b border-white/5'
         : `${useWideProjectLayout ? 'w-full lg:col-start-1 lg:row-start-1 lg:row-span-2' : 'w-full'} p-6 ${widePanelPadding} ${useWideProjectLayout ? 'md:overflow-y-auto custom-scrollbar' : ''} ${useConstrainedWideProjectLayout ? 'min-h-0' : ''} flex flex-col ${useWideProjectLayout ? 'order-2 lg:order-none border-b lg:border-b-0' : 'order-2 border-b'} border-white/5`;
@@ -418,7 +420,7 @@ const FeaturedProjects = ({ onModalActivityChange }) => {
     const projectTitleClass = useCompactProjectModal
         ? 'text-3xl font-bold text-white tracking-tighter leading-tight'
         : `text-3xl ${useConstrainedWideProjectLayout ? 'md:text-4xl xl:text-5xl' : 'md:text-5xl'} font-bold text-white tracking-tighter leading-tight`;
-    const projectProblemGridClass = useCompactProjectModal
+    const projectProblemGridClass = useCompactProjectModal || useNarrowHomeHubLayout
         ? 'grid grid-cols-1 gap-6 py-2'
         : 'grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 py-2';
     const compactModalMotion = useCompactProjectModal
