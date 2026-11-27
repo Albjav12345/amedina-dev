@@ -17,6 +17,13 @@ import portfolioData from '../../data/portfolio';
 
 const { projects } = portfolioData;
 
+const mobileGalleryLayout = {
+    4: 'compact',
+    5: 'compact',
+    6: 'companion',
+    8: 'lead',
+};
+
 const cardVariants = {
     visible: {
         opacity: 1,
@@ -69,6 +76,7 @@ const ProjectTile = memo(function ProjectTile({
             onViewportLeave={(entry) => onViewportAction(project.id, false, entry)}
             variants={cardVariants}
             data-gallery-size={project.gallerySize || 'standard'}
+            data-mobile-layout={mobileGalleryLayout[project.id]}
             data-gallery-hidden={shouldHideGalleryCard}
             className={`project-tile project-tile--${project.gallerySize || 'standard'} ${project.documentationLink ? 'project-tile--documented' : ''} gpu-accelerated layout-projection-surface group relative flex flex-col overflow-hidden rounded-xl border text-left ${shouldHideGalleryCard ? 'border-transparent bg-transparent' : 'border-white/10 bg-dark-high/90'}`}
             style={isElevatedCard ? { zIndex: 80 } : undefined}
