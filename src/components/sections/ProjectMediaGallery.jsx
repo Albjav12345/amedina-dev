@@ -22,7 +22,7 @@ export default function ProjectMediaGallery({ project }) {
                 <span className="inline-flex items-center gap-2">{isDemo ? <Play className="h-3 w-3" /> : <Images className="h-3 w-3" />}{isDemo ? 'Project demo' : 'Product gallery'}</span>
                 {items.length > 1 && <span>{String(selected + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}</span>}
             </div>
-            <div className={`relative overflow-hidden rounded-xl border border-white/10 bg-black shadow-2xl ${isPortraitDemo ? 'aspect-[4/5] md:aspect-[4/3]' : 'aspect-video'}`}>
+            <div className={`relative aspect-video overflow-hidden rounded-xl border border-white/10 bg-black shadow-2xl ${isPortraitDemo ? 'max-md:aspect-[4/5]' : ''}`}>
                 {isYoutubeDemo && active.src && !youtubePlaybackUrl ? (
                     <button
                         type="button"
